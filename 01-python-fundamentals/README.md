@@ -16,7 +16,25 @@ Every topic blends **concept → math → code → reflection**, forming the hab
 
 ## 🗂 Folder Structure
 
-01-python-fundamentals/ ├── notebooks/ │ ├── 01a_core_python.ipynb │ ├── 01b_iterators_generators.ipynb │ ├── 01c_numpy_vectorization.ipynb │ ├── 01d_oop_for_ml.ipynb │ ├── 01e_functional_patterns.ipynb │ ├── 01f_modular_code_design.ipynb │ └── 01g_practice_exercises.ipynb ├── notes/ │ ├── 01a_core_python.md │ ├── 01b_iterators_generators.md │ ├── 01c_numpy_vectorization.md │ ├── 01d_oop_for_ml.md │ ├── 01e_functional_patterns.md │ ├── 01f_modular_code_design.md │ └── 01g_summary_and_references.md ├── README.md └── requirements.txt
+01-python-fundamentals/
+├── notebooks/
+│ ├── 01a_core_python.ipynb
+│ ├── 01b_iterators_generators.ipynb
+│ ├── 01c_numpy_vectorization.ipynb
+│ ├── 01d_oop_for_ml.ipynb
+│ ├── 01e_functional_patterns.ipynb
+│ ├── 01f_modular_code_design.ipynb
+│ └── 01g_practice_exercises.ipynb
+├── notes/
+│ ├── 01a_core_python.md
+│ ├── 01b_iterators_generators.md
+│ ├── 01c_numpy_vectorization.md
+│ ├── 01d_oop_for_ml.md
+│ ├── 01e_functional_patterns.md
+│ ├── 01f_modular_code_design.md
+│ └── 01g_summary_and_references.md
+├── README.md
+└── requirements.txt
 
 Each notebook explores a complete topic with:
 
